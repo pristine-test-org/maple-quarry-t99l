@@ -1,5 +1,3 @@
-Live production site runs at https://maple-quarry-t99l-lotus-28z.vercel.app
-
 # Maple Quarry: Monorepo · Vercel (protected)
 
 A monorepo with three apps on **Vercel**, with preview links **behind Vercel's login (Standard Protection)**. Static Vite +
