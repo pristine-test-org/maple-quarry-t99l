@@ -1,4 +1,4 @@
-Production site runs at https://example.org
+Production site runs at https://maple-quarry-t99l-lotus-28z.vercel.app
 
 # Maple Quarry: Monorepo · Vercel (protected)
 
