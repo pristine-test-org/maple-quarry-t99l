@@ -1,4 +1,5 @@
-Live production site runs at https://maple-quarry-t99l-lotus-28z.vercel.app
+Production app runs at https://maple-quarry-t99l-reef-fen.vercel.app
+Staging demo runs at https://example.com
 
 # Maple Quarry: Monorepo · Vercel (protected)
 
